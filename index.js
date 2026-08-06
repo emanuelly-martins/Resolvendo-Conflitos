@@ -8,31 +8,39 @@ console.log(`Filme 2: ${filmes[3]}`);
 
 // desenvolvedor A
 // desenvolvimento 1
-let filmes1 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
-filmes1.shift();
-console.table(filmes1);
+let filmes01 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+filmes01.shift();
+console.table(filmes01);
 
 // desenvolvimento 2
-let filmes2 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
-filmes2.unshift("Os farofeiros");
-console.table(filmes2);
+let filmes02 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+filmes02.unshift("Os farofeiros");
+console.table(filmes02);
 
 // desenvolvimento 3
-let filmes3 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
-let filmeEncontrado = filmes3.find (filme => filme === "Pantera Negra");
+let filmes03 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+let filmeEncontrado = filmes03.find (filme => filme === "Pantera Negra");
 console.log(filmeEncontrado);
 
 // desenvolvimento 4
-let filmes4 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
-filmes4.sort();
-console.table(filmes4);
+let filmes04 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+filmes04.sort();
+console.table(filmes04);
 
 // desenvolvedor C
 // desenvolvimento 1
-let filmes5 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+let filmes05 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
 console.log(filmes5.length);
 
 // desenvolvimento 2
-let filmes6 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
-let filmeMap = filmes6.map((filme) => filme.toUpperCase());
-console.table(filmes6);
+let filmes06 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+let filmeMap = filmes06.map((filme) => filme.toUpperCase());
+console.table(filmes06);
+
+// desenvolvimento 4
+let filmes07 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+if (filmes07 >= 5) {
+    console.log("O array possui quantidade suficiente de registros.");
+} else {
+    console.log("O array possui quantidade insuficiente de registros.");
+}
