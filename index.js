@@ -21,3 +21,8 @@ console.table(filmes2);
 let filmes3 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
 let filmeEncontrado = filmes3.find (filme => filme === "Pantera Negra");
 console.log(filmeEncontrado);
+
+// desenvolvimento 4
+let filmes4 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+filmes4.sort();
+console.table(filmes4);
