@@ -26,3 +26,8 @@ console.log(filmeEncontrado);
 let filmes4 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
 filmes4.sort();
 console.table(filmes4);
+
+// desenvolvedor C
+// desenvolvimento 1
+let filmes5 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+console.log(filmes5.length);
