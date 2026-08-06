@@ -31,3 +31,8 @@ console.table(filmes4);
 // desenvolvimento 1
 let filmes5 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
 console.log(filmes5.length);
+
+// desenvolvimento 2
+let filmes6 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+let filmeMap = filmes6.map((filme) => filme.toUpperCase());
+console.table(filmes6);
