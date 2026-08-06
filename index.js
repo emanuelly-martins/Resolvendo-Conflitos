@@ -26,6 +26,30 @@ console.log(filmeEncontrado);
 let filmes04 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
 filmes04.sort();
 console.table(filmes04);
+//desenvolvedor B
+//desenvolvimento1
+filmes.pop();
+console.table(filmes);
+
+//desenvolvedor B
+//desenvolvimento2
+filmes.push("A princesa e o sapo");
+console.table(filmes);
+
+//desenvolvedor B
+//desenvolvimento 3
+let filmesM = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+let novoArray = filmesM.filter((filmeM) => filmeM.length > 2);
+console.table(novoArray);
+
+
+
+//desenvolvedor B
+//desenvolvimento 4
+let filmes2 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+filmes2.reverse();
+console.table(filmes2);
+
 
 // desenvolvedor C
 // desenvolvimento 1
@@ -36,6 +60,12 @@ console.log(filmes5.length);
 let filmes06 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
 let filmeMap = filmes06.map((filme) => filme.toUpperCase());
 console.table(filmes06);
+
+//desenvolvimento 3
+let cinema = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
+for (let cinema of cinema) {
+    console.log(cinema);
+}
 
 // desenvolvimento 4
 let filmes07 = ['Homem-Aranha', 'Pantera Negra', 'Vingadores Ultimato', 'Odisseia'];
