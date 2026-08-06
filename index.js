@@ -7,3 +7,6 @@ console.log(`Filme 2: ${filmes[3]}`);
 
 filmes.pop();
 console.table(filmes);
+
+filmes.push("A princesa e o sapo");
+console.table(filmes);
